@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="uts2.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+        <header>
+        <h1>
+            <img src="logombun2.png" alt="logo">
+        </h1>
+    </header>
+    <header id="header2">
+    </header>
+    <br>
+    <br>
+    <section class="menu-section">
+        <h2>Klik menu untuk pesan </h2>
+    </section>
+    <div class="menu-container">
+    <div class="menu-item" onclick="openForm('Brownies Almond')">
+      <img src="menu1.jpg" alt="Brownies Almond">
+      <p>Brownies Almond - 50k</p>
+    </div>
+
+    <div class="menu-item" onclick="openForm('Brownies ChocoChip')">
+      <img src="menu2.jpg" alt="Brownies ChocoChip" />
+      <p>Brownies ChocoChip - 45k</p>
+    </div>
+
+    <div class="menu-item" onclick="openForm('Brownies Keju')">
+      <img src="menu3.jpg" alt="Brownies Keju" />
+      <p>Brownies Keju - 50k</p>
+    </div>
+
+    <div class="menu-item" onclick="openForm('Brownies Tiramond')">
+      <img src="menu4.jpg" alt="Brownies Tiramond" />
+      <p>Brownies Tiramond - 50k</p>
+    </div>
+
+    <div class="menu-item" onclick="openForm('Brownies Cup Mix')">
+      <img src="menu5.jpg" alt="Brownies Cup Mix" />
+      <p>Brownies Cup Mix - 65k</p>
+    </div>
+
+    <div class="menu-item" onclick="openForm('Hot Chocolate')">
+      <img src="hot chocolate.jpg" alt="Hot Chocolate" />
+      <p>Hot Chocolate - 18k</p>
+    </div>
+
+    <div class="menu-item" onclick="openForm('Lychee Tea')">
+      <img src="lychee tea.jpg" alt="Lychee Tea" />
+      <p>Lychee Tea - 23k</p>
+    </div>
+
+    <div class="menu-item" onclick="openForm('Milk Tea')">
+      <img src="milk tea.jpg" alt="Milk Tea" />
+      <p>Milk Tea - 25k</p>
+    </div>
+  </div>
+  <br>
+  <br>
+    <section class="menu-section">
+        <h2>Mau pesan tapi malas pergi keluar rumah ? Online delivery solusi nya!! Klik untuk melakukan pesanan </h2>
+    </section>
+    <div class="online">
+      <a href="https://gofood.link/a/AK6MsDj" class="online-food">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <p>go-food Bintaro</p>
+      </a>
+      <a href="https://gofood.link/u/gKKg" class="online-food">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <p>go-food Depok</p>
+      </a>
+      <a href="https://gofood.link/u/15ke3" class="online-food">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <p>go-food Palmerah</p>
+      </a>
+    </div>
+    <div class="icon">
+      <a href="uts.html" class="icon-box">
+        <i class="fa-solid fa-house"></i>
+          <p>Home</p>
+      </a>
+        <a href="price&menuuts.html" class="icon-box">
+            <i class="fa-solid fa-utensils"></i>
+            <p>Menu & Price</p>
+        </a>
+        <a href="locationuts.html" class="icon-box">
+            <i class="fa-solid fa-map-location-dot"></i>
+            <p>Location</p>
+        </a>
+        <a href="aboututs.html" class="icon-box">
+            <i class="fa-solid fa-thumbs-up"></i>
+            <p>About</p>
+        </a>
+    </div>
+
+  <div class="popup" id="orderForm">
+    <div class="popup-content">
+      <span class="close-btn" onclick="closeForm()">&times;</span>
+      <h2 id="menuTitle"></h2>
+
+      <label>Nama:</label>
+      <input type="text" placeholder="Masukkan nama kamu">
+
+      <label>No. HP:</label>
+      <input type="text" placeholder="Masukkan nomor WhatsApp">
+
+      <label>Jumlah:</label>
+      <input type="number" min="1" placeholder="Jumlah pesanan">
+
+      <label>Catatan:</label>
+      <textarea rows="3" placeholder="Contoh: tanpa kacang, extra coklat"></textarea>
+
+      <button onclick="submitOrder()">Kirim Pesanan</button>
+    </div>
+  </div>
+
+  <script>
+    function openForm(menuName) {
+      document.getElementById("orderForm").style.display = "flex";
+      document.getElementById("menuTitle").innerText = "Pesan " + menuName;
+    }
+
+    function closeForm() {
+      document.getElementById("orderForm").style.display = "none";
+    }
+
+    function submitOrder() {
+      alert("Terima Kasih Manies, Pesananmu Sudah Kami Terima Ya!");
+      closeForm();
+    }
+  </script>
+
+</body>
+</html>
